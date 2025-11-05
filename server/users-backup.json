@@ -1,0 +1,27 @@
+{
+  "users": [
+    {
+      "email": "creator@gmail.com",
+      "password": "$2b$10$W.rjIjnnskDzOm1L8HQsO.4j.YVfpunNtJlK6tlc/uMOPbQNiFLE.",
+      "firstName": "John",
+      "lastName": "Creator",
+      "role": "creator"
+    },
+    {
+      "email": "approver@gmail.com",
+      "password": "$2b$10$p0iNfx.SO19MLevTV7LnGumR4wYFK.eRWkX5dNLrIzShf67xRnXde",
+      "firstName": "Jane",
+      "lastName": "Approver",
+      "role": "approver"
+    },
+    {
+      "email": "issuer@gmail.com",
+      "password": "$2b$10$muKvZMDzNu3PaKyAQ3MyQOaV1iorSWhysyDMVEGrznYsH94vU1Xle",
+      "firstName": "Bob",
+      "lastName": "Issuer",
+      "role": "issuer"
+    }
+  ],
+  "note": "User credentials with bcrypt hashed passwords. For demo plaintext credentials, see DEMO_CREDENTIALS.md",
+  "lastUpdated": "2025-11-05T04:55:27.915Z"
+}
